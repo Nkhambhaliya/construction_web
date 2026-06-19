@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Buildcon Infra | Construction & Infrastructure Company</title>
+    <meta name="description"
+        content="Leading construction company delivering residential, commercial, industrial, and infrastructure projects across India with quality, safety, and reliability.">
+
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Shree Buildcon Infra | Premium Construction">
+    <meta property="og:description" content="Building Tomorrow, Today. Leading construction company in India.">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-icon"><i class="fa-solid fa-helmet-safety"></i></div>
+            <div class="loader-text">Shree Buildcon</div>
+            <div class="loader-bar-container">
+                <div class="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-info">
+                <a href="tel:+919876543210"><i class="fa-solid fa-phone"></i> +91 98765 43210</a>
+                <a href="mailto:info@shreebuildcon.com"><i class="fa-solid fa-envelope"></i> info@shreebuildcon.com</a>
+                <span><i class="fa-regular fa-clock"></i> Mon–Sat | 9 AM – 7 PM</span>
+            </div>
+            <div class="top-social">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="#" class="logo">
+                <span class="logo-text">Shree Buildcon<span class="logo-dot">.</span></span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#quote" class="btn btn-primary">Get Quote</a>
+                <button class="hamburger" id="hamburger">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text reveal">
+                <h1>Building India's <span class="text-primary">Future</span> Infrastructure</h1>
+                <p>From residential projects to large-scale infrastructure developments, we deliver excellence with
+                    precision and integrity.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary btn-large">Explore Projects</a>
+                    <a href="#quote" class="btn btn-outline btn-large">Get Free Quote</a>
+                </div>
+            </div>
+            <div class="hero-stats-card reveal">
+                <div class="stat-item">
+                    <h3><span class="counter" data-target="20">0</span>+</h3>
+                    <p>Years Experience</p>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll Down</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Company Highlights Section -->
+    <section class="highlights section-padding">
+        <div class="container">
+            <div class="highlights-grid">
+                <div class="highlight-item reveal">
+                    <i class="fa-solid fa-helmet-safety"></i>
+                    <h2><span class="counter" data-target="20">0</span>+</h2>
+                    <p>Years Experience</p>
+                </div>
+                <div class="highlight-item reveal" style="transition-delay: 0.1s;">
+                    <i class="fa-solid fa-building"></i>
+                    <h2><span class="counter" data-target="500">0</span>+</h2>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="highlight-item reveal" style="transition-delay: 0.2s;">
+                    <i class="fa-solid fa-users-gear"></i>
+                    <h2><span class="counter" data-target="200">0</span>+</h2>
+                    <p>Skilled Engineers</p>
+                </div>
+                <div class="highlight-item reveal" style="transition-delay: 0.3s;">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    <h2><span class="counter" data-target="50">0</span>+</h2>
+                    <p>Cities Served</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container about-inner">
+            <div class="about-image reveal">
+                <img src="https://images.pexels.com/photos/585419/pexels-photo-585419.jpeg?auto=compress&cs=tinysrgb&w=800"
+                    alt="Construction Work">
+                <div class="experience-badge">
+                    <h3>20+</h3>
+                    <p>Years of<br>Excellence</p>
+                </div>
+            </div>
+            <div class="about-content reveal">
+                <div class="section-heading">
+                    <span class="subtitle">About Our Company</span>
+                    <h2>Building Tomorrow, Today with Unmatched Precision</h2>
+                </div>
+                <p class="about-desc">Shree Buildcon Infra is a premier construction and infrastructure development
+                    company. We specialize in transforming visions into reality through innovative engineering and
+                    steadfast commitment to quality.</p>
+
+                <div class="about-features">
+                    <div class="feature">
+                        <div class="feature-icon"><i class="fa-solid fa-check"></i></div>
+                        <div class="feature-text">
+                            <h4>Quality Assurance</h4>
+                            <p>Premium materials and rigorous testing protocols.</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <div class="feature-text">
+                            <h4>Safety Standards</h4>
+                            <p>Zero-tolerance policy for workplace hazards.</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                        <div class="feature-text">
+                            <h4>Timely Delivery</h4>
+                            <p>Strict adherence to project timelines and milestones.</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="#about" class="btn btn-primary mt-20">Know More About Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section-padding bg-light" id="services">
+        <div class="container">
+            <div class="section-heading text-center reveal">
+                <span class="subtitle">Our Services</span>
+                <h2>Comprehensive Construction Solutions</h2>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fa-solid fa-house-chimney"></i></div>
+                    <h3>Residential Construction</h3>
+                    <p>Luxury homes, apartments, and large-scale housing projects built with modern aesthetics.</p>
+                    <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card reveal" style="transition-delay: 0.1s;">
+                    <div class="service-icon"><i class="fa-solid fa-city"></i></div>
+                    <h3>Commercial Construction</h3>
+                    <p>State-of-the-art corporate offices, shopping malls, and dynamic retail complexes.</p>
+                    <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card reveal" style="transition-delay: 0.2s;">
+                    <div class="service-icon"><i class="fa-solid fa-industry"></i></div>
+                    <h3>Industrial Construction</h3>
+                    <p>Robust factories, expansive warehouses, and heavy-duty manufacturing plants.</p>
+                    <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fa-solid fa-bridge-water"></i></div>
+                    <h3>Infrastructure Development</h3>
+                    <p>Critical public projects including highways, bridges, and urban development.</p>
+                    <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card reveal" style="transition-delay: 0.1s;">
+                    <div class="service-icon"><i class="fa-solid fa-hammer"></i></div>
+                    <h3>Renovation & Remodeling</h3>
+                    <p>Transforming and modernizing existing structures to meet contemporary standards.</p>
+                    <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card reveal" style="transition-delay: 0.2s;">
+                    <div class="service-icon"><i class="fa-solid fa-list-check"></i></div>
+                    <h3>Project Management</h3>
+                    <p>End-to-end execution, planning, and supervision to ensure flawless delivery.</p>
+                    <a href="#" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us section-padding">
+        <div class="container">
+            <div class="section-heading text-center reveal">
+                <span class="subtitle">Why Choose Us</span>
+                <h2>The Shree Buildcon Advantage</h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card reveal">
+                    <div class="f-icon"><i class="fa-solid fa-gem"></i></div>
+                    <h4>Quality Construction</h4>
+                    <p>Using top-grade materials for lasting durability.</p>
+                </div>
+                <div class="feature-card reveal" style="transition-delay: 0.1s;">
+                    <div class="f-icon"><i class="fa-solid fa-stopwatch"></i></div>
+                    <h4>On-Time Delivery</h4>
+                    <p>Strict adherence to project timelines.</p>
+                </div>
+                <div class="feature-card reveal" style="transition-delay: 0.2s;">
+                    <div class="f-icon"><i class="fa-solid fa-user-tie"></i></div>
+                    <h4>Experienced Team</h4>
+                    <p>Certified engineers and professionals.</p>
+                </div>
+                <div class="feature-card reveal" style="transition-delay: 0.3s;">
+                    <div class="f-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                    <h4>Transparent Pricing</h4>
+                    <p>Honest estimates with no hidden costs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="projects section-padding bg-dark" id="projects">
+        <div class="container">
+            <div class="section-heading light text-center reveal">
+                <span class="subtitle">Our Portfolio</span>
+                <h2>Featured Projects</h2>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card reveal">
+                    <div class="project-img">
+                        <img src="https://images.pexels.com/photos/159306/construction-site-build-construction-work-159306.jpeg?auto=compress&cs=tinysrgb&w=800"
+                            alt="Skyline Towers">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <span class="p-category">Residential</span>
+                                <h3>Skyline Towers</h3>
+                                <p><i class="fa-solid fa-location-dot"></i> Mumbai | 2024</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card reveal" style="transition-delay: 0.1s;">
+                    <div class="project-img">
+                        <img src="https://images.pexels.com/photos/2244746/pexels-photo-2244746.jpeg?auto=compress&cs=tinysrgb&w=800"
+                            alt="Green Valley Residency">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <span class="p-category">Residential</span>
+                                <h3>Green Valley Residency</h3>
+                                <p><i class="fa-solid fa-location-dot"></i> Pune | 2023</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card reveal" style="transition-delay: 0.2s;">
+                    <div class="project-img">
+                        <img src="https://images.pexels.com/photos/1216589/pexels-photo-1216589.jpeg?auto=compress&cs=tinysrgb&w=800"
+                            alt="Metro Business Hub">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <span class="p-category">Commercial</span>
+                                <h3>Metro Business Hub</h3>
+                                <p><i class="fa-solid fa-location-dot"></i> Ahmedabad | 2025</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="project-card reveal">
+                    <div class="project-img">
+                        <img src="https://images.pexels.com/photos/544971/pexels-photo-544971.jpeg?auto=compress&cs=tinysrgb&w=800"
+                            alt="Industrial Logistics Park">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <span class="p-category">Industrial</span>
+                                <h3>Logistics Park</h3>
+                                <p><i class="fa-solid fa-location-dot"></i> Surat | 2022</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div class="project-card reveal" style="transition-delay: 0.1s;">
+                    <div class="project-img">
+                        <img src="https://images.pexels.com/photos/4321802/pexels-photo-4321802.jpeg?auto=compress&cs=tinysrgb&w=800"
+                            alt="Smart City Road Project">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <span class="p-category">Infrastructure</span>
+                                <h3>Smart City Roads</h3>
+                                <p><i class="fa-solid fa-location-dot"></i> Gandhinagar | 2023</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 6 -->
+                <div class="project-card reveal" style="transition-delay: 0.2s;">
+                    <div class="project-img">
+                        <img src="https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=800"
+                            alt="Riverfront Commercial Plaza">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <span class="p-category">Commercial</span>
+                                <h3>Riverfront Plaza</h3>
+                                <p><i class="fa-solid fa-location-dot"></i> Ahmedabad | 2024</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-40">
+                <a href="#" class="btn btn-primary">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Construction Process Timeline -->
+    <section class="process section-padding">
+        <div class="container">
+            <div class="section-heading text-center reveal">
+                <span class="subtitle">How We Work</span>
+                <h2>Our Construction Process</h2>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                <div class="timeline-item reveal">
+                    <div class="t-dot">1</div>
+                    <div class="t-content">
+                        <h4>Consultation</h4>
+                        <p>Understanding client vision, requirements, and budget constraints.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="t-dot">2</div>
+                    <div class="t-content">
+                        <h4>Planning & Design</h4>
+                        <p>Architectural drafting, structural engineering, and design approval.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="t-dot">3</div>
+                    <div class="t-content">
+                        <h4>Pre-Construction</h4>
+                        <p>Permit acquisition, site preparation, and material sourcing.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="t-dot">4</div>
+                    <div class="t-content">
+                        <h4>Construction Phase</h4>
+                        <p>Execution with rigorous quality control and safety measures.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="t-dot">5</div>
+                    <div class="t-content">
+                        <h4>Quality Inspection</h4>
+                        <p>Final audits ensuring everything meets our premium standards.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="t-dot">6</div>
+                    <div class="t-content">
+                        <h4>Project Handover</h4>
+                        <p>Delivery of the completed project to the client on schedule.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team section-padding bg-light" id="team">
+        <div class="container">
+            <div class="section-heading text-center reveal">
+                <span class="subtitle">Our Leaders</span>
+                <h2>Expert Leadership Team</h2>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-card reveal">
+                    <div class="team-img">
+                        <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=500"
+                            alt="CEO">
+                        <div class="team-social">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4>Rajesh Sharma</h4>
+                        <p>Chief Executive Officer</p>
+                    </div>
+                </div>
+                <div class="team-card reveal" style="transition-delay: 0.1s;">
+                    <div class="team-img">
+                        <img src="https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=500"
+                            alt="Project Director">
+                        <div class="team-social">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4>Priya Patel</h4>
+                        <p>Project Director</p>
+                    </div>
+                </div>
+                <div class="team-card reveal" style="transition-delay: 0.2s;">
+                    <div class="team-img">
+                        <img src="https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg?auto=compress&cs=tinysrgb&w=500"
+                            alt="Chief Engineer">
+                        <div class="team-social">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4>Amit Desai</h4>
+                        <p>Chief Engineer</p>
+                    </div>
+                </div>
+                <div class="team-card reveal" style="transition-delay: 0.3s;">
+                    <div class="team-img">
+                        <img src="https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg?auto=compress&cs=tinysrgb&w=500"
+                            alt="Operations Head">
+                        <div class="team-social">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4>Vikram Singh</h4>
+                        <p>Operations Head</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section-padding">
+        <div class="container">
+            <div class="section-heading text-center reveal">
+                <span class="subtitle">Client Reviews</span>
+                <h2>What Our Clients Say</h2>
+            </div>
+
+            <div class="testimonial-carousel reveal">
+                <div class="testi-track" id="testiTrack">
+                    <!-- Slide 1 -->
+                    <div class="testi-slide active">
+                        <div class="testi-content">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="quote">"Shree Buildcon delivered our corporate headquarters ahead of schedule.
+                                Their attention to detail, safety standards, and transparent communication made the
+                                entire process seamless."</p>
+                            <div class="client-info">
+                                <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=150"
+                                    alt="Client 1">
+                                <div>
+                                    <h5>Rakesh Jhunjhunwala</h5>
+                                    <span>MD, Skyline Group</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="testi-slide">
+                        <div class="testi-content">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            <p class="quote">"Exceptional quality and professionalism. They managed our large-scale
+                                residential project perfectly. I highly recommend Shree Buildcon for any serious
+                                infrastructure needs."</p>
+                            <div class="client-info">
+                                <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=150"
+                                    alt="Client 2">
+                                <div>
+                                    <h5>Anjali Mehta</h5>
+                                    <span>Director, Mehta Realtors</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testi-controls">
+                    <button id="prevTesti"><i class="fa-solid fa-arrow-left"></i></button>
+                    <div class="dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                    </div>
+                    <button id="nextTesti"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety & Quality Badges -->
+    <section class="safety-badges bg-dark section-padding">
+        <div class="container">
+            <div class="badges-grid reveal">
+                <div class="badge-item">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h4>ISO 9001:2015</h4>
+                    <p>Certified Quality</p>
+                </div>
+                <div class="badge-item">
+                    <i class="fa-solid fa-shield-virus"></i>
+                    <h4>100% Safety</h4>
+                    <p>Compliance Record</p>
+                </div>
+                <div class="badge-item">
+                    <i class="fa-solid fa-landmark"></i>
+                    <h4>Govt. Approved</h4>
+                    <p>Class A Contractor</p>
+                </div>
+                <div class="badge-item">
+                    <i class="fa-solid fa-leaf"></i>
+                    <h4>Eco-Friendly</h4>
+                    <p>Green Building Stds.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Form & Contact Section -->
+    <section class="contact section-padding" id="contact">
+        <div class="container contact-inner">
+            <div class="contact-info reveal" id="quote">
+                <div class="section-heading">
+                    <span class="subtitle">Get In Touch</span>
+                    <h2>Request a Free Quote</h2>
+                </div>
+                <p>Ready to start your next big project? Fill out the form and our experts will get back to you with a
+                    detailed proposal.</p>
+
+                <div class="c-details-list mt-40">
+                    <div class="c-detail">
+                        <div class="c-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h5>Call Us Today</h5>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="c-detail">
+                        <div class="c-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <h5>Email Us</h5>
+                            <p>info@shreebuildcon.com</p>
+                        </div>
+                    </div>
+                    <div class="c-detail">
+                        <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h5>Office Address</h5>
+                            <p>SG Highway, Ahmedabad, Gujarat, India</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-wrapper reveal">
+                <form id="quoteForm" class="quote-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" required placeholder="+91 XXXXX XXXXX">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="projectType">Project Type *</label>
+                            <select id="projectType" required>
+                                <option value="" disabled selected>Select Type</option>
+                                <option value="residential">Residential</option>
+                                <option value="commercial">Commercial</option>
+                                <option value="industrial">Industrial</option>
+                                <option value="infrastructure">Infrastructure</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="location">Project Location *</label>
+                        <input type="text" id="location" required placeholder="City, State">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Project Details / Message</label>
+                        <textarea id="message" rows="4"
+                            placeholder="Tell us briefly about your requirement..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Submit Request <i
+                            class="fa-solid fa-paper-plane"></i></button>
+                </form>
+
+                <!-- Success Message -->
+                <div class="success-message" id="successMessage">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <h4>Request Submitted Successfully!</h4>
+                    <p>Our team will contact you shortly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <div class="map-section reveal">
+        <!-- Google Map Placeholder iframe -->
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117506.22591632283!2d72.45037136005708!3d23.020243398939634!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e848aba5bd449%3A0x4fcedd11614f6516!2sAhmedabad%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+            width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-col brand-col">
+                <a href="#" class="logo light">
+                    <span class="logo-text">Shree Buildcon<span class="text-primary">.</span></span>
+                </a>
+                <p>Building India's future infrastructure with uncompromising quality, safety, and innovation.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#projects">Our Projects</a></li>
+                    <li><a href="#team">Leadership Team</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Our Services</h4>
+                <ul>
+                    <li><a href="#">Residential Construction</a></li>
+                    <li><a href="#">Commercial Development</a></li>
+                    <li><a href="#">Industrial Facilities</a></li>
+                    <li><a href="#">Infrastructure Projects</a></li>
+                    <li><a href="#">Project Management</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col newsletter-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe to our newsletter for the latest updates and industry insights.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your Email Address" required>
+                    <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container f-bottom-inner">
+                <p>&copy; 2026 Shree Buildcon Infra. All Rights Reserved.</p>
+                <p>Designed for Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Actions -->
+    <a href="#" class="back-to-top" id="backToTop"><i class="fa-solid fa-chevron-up"></i></a>
+    <a href="https://wa.me/919876543210" class="floating-wa" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+    <a href="#quote" class="floating-quote">Get Quote</a>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
